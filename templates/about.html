@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        :root {
+            --primary: #1d4ed8;
+            --primary-dark: #1e3a8a;
+            --accent: #0ea5e9;
+            --bg: #f4f7fb;
+            --card: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* ---------- Hero ---------- */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark), var(--accent));
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px 100px;
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            margin: 0 0 12px;
+            letter-spacing: 0.5px;
+        }
+
+        .hero p {
+            max-width: 700px;
+            margin: 0 auto;
+            font-size: 18px;
+            opacity: 0.95;
+        }
+
+        /* ---------- Layout ---------- */
+        .container {
+            max-width: 1000px;
+            margin: -50px auto 50px;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 28px;
+            box-shadow: 0 8px 24px rgba(30, 58, 138, 0.08);
+        }
+
+        .card h2 {
+            color: var(--primary);
+            font-size: 28px;
+            margin: 0 0 12px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .card h2::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 60px;
+            height: 4px;
+            border-radius: 2px;
+            background: var(--accent);
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 17px;
+            margin: 10px 0;
+        }
+
+        /* ---------- About + image ---------- */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .about-grid img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 14px;
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+        }
+
+        /* ---------- Two feature cards ---------- */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
+        .features .card { margin-bottom: 0; }
+
+        .badge {
+            display: inline-block;
+            background: #e0ecff;
+            color: var(--primary);
+            font-size: 13px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            margin: 10px 0 0;
+            color: var(--muted);
+        }
+
+        .card li { margin-bottom: 6px; }
+
+        /* ---------- Footer ---------- */
+        footer {
+            text-align: center;
+            padding: 24px 20px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* ---------- Mobile ---------- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 32px; }
+            .about-grid,
+            .features { grid-template-columns: 1fr; }
+            .card { padding: 24px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="hero">
+        <h1>About Us</h1>
+        <p>Quality education, practical skills and modern technology, all in one place.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- About section -->
+        <section class="card about-grid">
+            <div>
+                <h2>Who We Are</h2>
+                <p>
+                    We are dedicated to providing quality education and helping
+                    students develop new skills and knowledge. Our mission is to
+                    create better learning opportunities for everyone.
+                </p>
+                <p>
+                    We combine hands-on training with real-world technology
+                    experience so that our students are ready for today's job market.
+                </p>
+            </div>
+
+            <!-- Apni original image ka src yahan wapas laga dein -->
+            <img src="data:image/png;base64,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" alt="About Us Image">
+        </section>
+
+        <!-- Rohi Skills + PSEB -->
+        <section class="features">
+
+            <article class="card">
+                <span class="badge">Training Program</span>
+                <h2>Rohi Skills</h2>
+                <p>
+                    Rohi Skills is our skills-development initiative that helps
+                    young people learn practical, job-ready skills.
+                </p>
+                <ul>
+                    <li>Hands-on, practical training</li>
+                    <li>Guidance from experienced mentors</li>
+                    <li>Skills that open doors to jobs and freelancing</li>
+                </ul>
+            </article>
+
+            <article class="card">
+                <span class="badge">Software House</span>
+                <h2>PSEB Software House</h2>
+                <p>
+                    Our software house, associated with the Pakistan Software
+                    Export Board (PSEB), builds reliable digital solutions for
+                    clients.
+                </p>
+                <ul>
+                    <li>Web and mobile app development</li>
+                    <li>Custom software solutions</li>
+                    <li>Real projects where students gain experience</li>
+                </ul>
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer>
+        &copy; 2026 All rights reserved.
+    </footer>
+
+</body>
+</html>

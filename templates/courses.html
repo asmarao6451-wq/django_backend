@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future IT Institute | Courses in Bahawalpur</title>
+
+    <style>
+        :root {
+            --brand: #1d4ed8;
+            --brand-dark: #1e3a8a;
+            --accent: #f59e0b;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --bg: #f1f5f9;
+            --radius: 14px;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .navbar {
+            padding: 14px 30px;
+            background: var(--brand-dark);
+            color: #fff;
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .hero {
+            padding: 70px 20px;
+            text-align: center;
+            color: #fff;
+            background:
+                radial-gradient(circle at 85% 20%, rgba(245, 158, 11, 0.4), transparent 40%),
+                linear-gradient(135deg, var(--brand), var(--brand-dark));
+        }
+        .hero h1 { font-size: 2.4rem; line-height: 1.2; margin-bottom: 8px; }
+        .hero p { opacity: 0.9; }
+        .count {
+            display: inline-block;
+            margin-top: 16px;
+            padding: 5px 18px;
+            background: rgba(255, 255, 255, 0.18);
+            border-radius: 30px;
+            font-size: 0.9rem;
+        }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 50px 20px; }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 24px;
+        }
+
+        .course-card {
+            display: flex;
+            flex-direction: column;
+            padding: 26px;
+            background: #fff;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 28px rgba(0, 0, 0, 0.15);
+        }
+
+        .level {
+            align-self: flex-start;
+            margin-bottom: 10px;
+            padding: 3px 12px;
+            background: #e0f2fe;
+            color: #075985;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+        .course-card h2 { font-size: 1.25rem; margin-bottom: 6px; }
+        .desc { flex: 1; color: var(--muted); font-size: 0.95rem; margin-bottom: 16px; }
+        .duration { font-weight: 600; margin-bottom: 14px; }
+
+        .card-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 14px;
+            border-top: 1px solid #e5e7eb;
+        }
+        .fee { font-size: 1.2rem; font-weight: 800; color: var(--brand); }
+        .fee.free { color: #16a34a; }
+
+        .btn {
+            padding: 8px 20px;
+            background: var(--brand);
+            color: #fff;
+            border-radius: 30px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .btn:hover { background: #111827; }
+
+        .footer {
+            padding: 36px 20px;
+            text-align: center;
+            background: #0f172a;
+            color: #cbd5e1;
+        }
+        .footer h3 { color: #fff; margin-bottom: 6px; }
+
+        @media (max-width: 600px) {
+            .hero { padding: 50px 16px; }
+            .hero h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">Bright Future IT Institute</header>
+
+    <section class="hero">
+        <h1>Courses in Bahawalpur</h1>
+        <p>Learn skills. Build your career.</p>
+        <span class="count">3 courses available</span>
+    </section>
+
+    <main class="container">
+        <div class="course-grid">
+
+            <div class="course-card">
+                <span class="level">Beginner</span>
+                <h2>Python Basics</h2>
+                <p class="desc">Learn variables, loops, functions and write your first programs.</p>
+                <p class="duration">Duration: 4 weeks</p>
+                <div class="card-footer">
+                    <span class="fee">Rs 5,000</span>
+                    <a href="tel:03000000000" class="btn">Enroll</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <span class="level">Intermediate</span>
+                <h2>Django Web Development</h2>
+                <p class="desc">Build dynamic websites with models, views, templates and forms.</p>
+                <p class="duration">Duration: 8 weeks</p>
+                <div class="card-footer">
+                    <span class="fee free">Free</span>
+                    <a href="tel:03000000000" class="btn">Enroll</a>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <span class="level">Intermediate</span>
+                <h2>React Frontend</h2>
+                <p class="desc">Create fast, modern user interfaces with components and hooks.</p>
+                <p class="duration">Duration: 6 weeks</p>
+                <div class="card-footer">
+                    <span class="fee">Rs 7,500</span>
+                    <a href="tel:03000000000" class="btn">Enroll</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <h3>Bright Future IT Institute</h3>
+        <p>Model Town A, Bahawalpur</p>
+        <p>0300-0000000 | info@brightfuture.pk</p>
+    </footer>
+</body>
+</html>
